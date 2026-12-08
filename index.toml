@@ -1,0 +1,10 @@
+hash-format = "sha256"
+
+[[files]]
+file = "README.md"
+hash = "9d3c806ea5b54f4b7e0795a471bd747c211cccc52e0a4c7bc1fced7218345392"
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "fdfb7949705c78c8ba2c44a86a6d185a898a17849f9d249747b11494ff378bb0"
+metafile = true

@@ -1,0 +1,13 @@
+name = "esplora v4"
+author = "mafieux"
+version = "26.3"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "da30295ffb711fdc30c142eb575b042890b24ae7d644ce43a978742005455daf"
+
+[versions]
+minecraft = "26.3"
+neoforge = "26.3.0.119"
